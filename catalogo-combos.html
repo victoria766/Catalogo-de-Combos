@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo de Combos 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --azul: #003087;
+    --azul-medio: #1a4fa0;
+    --azul-claro: #e8f0fe;
+    --azul-borde: #c2d4f5;
+    --blanco: #ffffff;
+    --gris-texto: #4a5568;
+    --gris-claro: #f7f9fc;
+    --acento: #0057d9;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Barlow', sans-serif;
+    background: var(--gris-claro);
+    color: #1a202c;
+    min-height: 100vh;
+  }
+
+  /* HEADER */
+  header {
+    background: var(--azul);
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,48,135,0.18);
+  }
+
+  .header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 24px;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+  }
+
+  .logo-area {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .logo-circle {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--blanco);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--azul);
+    letter-spacing: -0.5px;
+    flex-shrink: 0;
+  }
+
+  .logo-text {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--blanco);
+    letter-spacing: 0.5px;
+    line-height: 1.1;
+  }
+
+  .logo-sub {
+    font-size: 11px;
+    color: rgba(255,255,255,0.6);
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    display: block;
+  }
+
+  .header-badge {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.85);
+    font-weight: 500;
+    letter-spacing: 0.5px;
+  }
+
+  /* NAV */
+  nav {
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 0 24px;
+  }
+
+  nav::-webkit-scrollbar { display: none; }
+
+  nav a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 11px 16px;
+    white-space: nowrap;
+    border-bottom: 3px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+  }
+
+  nav a:hover, nav a.active {
+    color: var(--blanco);
+    border-bottom-color: var(--blanco);
+  }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, var(--azul) 0%, var(--azul-medio) 100%);
+    padding: 48px 24px 36px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 220px; height: 220px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: -40px;
+    width: 160px; height: 160px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+
+  .hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--blanco);
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+
+  .hero p {
+    color: rgba(255,255,255,0.7);
+    font-size: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  /* CONTENIDO */
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 16px 100px;
+  }
+
+  /* SECCIONES */
+  .seccion {
+    margin-bottom: 48px;
+    scroll-margin-top: 90px;
+  }
+
+  .seccion-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--azul-borde);
+  }
+
+  .seccion-icono {
+    width: 36px;
+    height: 36px;
+    background: var(--azul);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .seccion-icono svg {
+    width: 18px;
+    height: 18px;
+    fill: white;
+  }
+
+  .seccion-titulo {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--azul);
+    letter-spacing: 0.5px;
+  }
+
+  .seccion-count {
+    margin-left: auto;
+    font-size: 12px;
+    color: var(--gris-texto);
+    background: var(--azul-claro);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: 600;
+  }
+
+  /* GRILLA */
+  .grilla {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  @media (min-width: 768px) {
+    .grilla {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+  }
+
+  /* CARD COMBO */
+  .combo-card {
+    background: var(--blanco);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--azul-borde);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+  }
+
+  .combo-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,48,135,0.14);
+  }
+
+  .combo-card img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    display: block;
+  }
+
+  .combo-info {
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .combo-codigo {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--azul);
+    letter-spacing: 0.3px;
+  }
+
+  .combo-cantidad {
+    font-size: 12px;
+    color: var(--gris-texto);
+    background: var(--azul-claro);
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  /* BOTÓN FLOTANTE */
+  #btn-top {
+    position: fixed;
+    bottom: 28px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--azul);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(0,48,135,0.35);
+    opacity: 0;
+    transition: opacity 0.3s, transform 0.2s;
+    z-index: 999;
+    pointer-events: none;
+  }
+
+  #btn-top.visible {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  #btn-top:hover {
+    transform: scale(1.1);
+    background: var(--azul-medio);
+  }
+
+  /* PLACEHOLDER cuando no hay imagen */
+  .img-placeholder {
+    width: 100%;
+    aspect-ratio: 1/1;
+    background: var(--azul-claro);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--azul-medio);
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    color: var(--gris-texto);
+    background: var(--blanco);
+    border-top: 1px solid var(--azul-borde);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <div class="logo-area">
+      <div class="logo-circle">ARC</div>
+      <div class="logo-text">
+        Catálogo de Combos
+        <span class="logo-sub">Distribuidora Arcor · 2026</span>
+      </div>
+    </div>
+    <span class="header-badge">Equipo de Ventas</span>
+  </div>
+  <nav>
+    <a href="#impulso" class="active">Impulso</a>
+    <a href="#helados">Helados</a>
+    <a href="#embolsat">Embolsa-T</a>
+    <a href="#axf">AXF</a>
+    <a href="#programadores">Programadores</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Combos Vigentes</h1>
+  <p>Seleccioná una categoría o scrolleá para ver todos los combos disponibles.</p>
+</div>
+
+<main>
+
+  <!-- IMPULSO -->
+  <section class="seccion" id="impulso">
+    <div class="seccion-header">
+      <div class="seccion-icono">
+        <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+      </div>
+      <h2 class="seccion-titulo">Impulso</h2>
+      <span class="seccion-count">6 combos</span>
+    </div>
+    <div class="grilla">
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUDvDRLTy1DsHKzXSwEHfyABTcZuH_Y6VsN1pdbYCwbZIc4r4xZCFYd_KuGwhm1Moq1kzbkLNzr44IUHRmdTrVOM60k6IEXngtLFvU1Ja50jJk-FbD6V8RgqowD3s7ouSiJUSWwW16D0E2veB5-DybxIgExaeBGREWU3B_kb2pf4p5o3alGOGAgGA2xRGzHgVtRycEB7Ik9-qzHOlFpgomkLnD88_GlQUjgsgxM=w1280" alt="Combo #20191" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#20191</span>
+          <span class="combo-cantidad">48 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUD2Kk-IP0r0QEuojwlyneKvIn9XCChNBj6Mtwd1wAUws9ny9ufJ4meJwSwowOXoRqEB_8Ox8UW3fFza1ZHacdB4tXoEL08EGknr26KgNwi31y2Q7qW1RrhJXlHq8LOPOCJroPiTWeDbigzO8hTjC60bZj1XwNCWKDCq2uXfhnuPusjG_W2DCMjOZNUwyA7p-YK7k_5n1QKE0oBw8T4quqe0uNpa8xTa-6zC=w1280" alt="Combo #21118" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#21118</span>
+          <span class="combo-cantidad">29 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUDFjePUsOR61U_V_78nX7hJRUZMYoUghxmYEeXUtC89rix8F4WK4OYBUN0UmSBwiWvuR7243iP7DxFfdwIqyw4Q5JwFcUrJZGq3YphHHLgP3t5PiwBgQEA0Zy0uEAYn6WuGBZb6mpWoZHUiJXsymDvH47ZxDzI_9UphWj18VaV3N-RwSuGKe9G1CjkAUCqKuzu2w4omBLsaIO8xveokYIqUQ5rx8Xfe_sLv0=w1280" alt="Combo #21402" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#21402</span>
+          <span class="combo-cantidad">42 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUCcQOuOQzl_zSHqcWhMjxlo7jZyo7Rt7HD2QXuqrdAmM40jGHX2A1-dqpz97AV9nsLlMXyWYb576XRt6MuLVTxtOj3EtmGZUHd5uOcoYufliUi-yrLhJcbbAtnomaPeKTSkodPWA7VLE4Vx4kpu7mxfoAb39YCBg7uacPFEv5AYRZ0rF93Vftq1l4BnAJKmRc8L_9s6SuwlyJkYoxzBjGpfre_XDTYjtTbnXdc=w1280" alt="Combo #21500" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#21500</span>
+          <span class="combo-cantidad">49 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUDV_rF_P_ZVxCswP3YereBKAMKBzMqzRJ63Gw5oBsZvmnQK-X7L-ueJyw8TMBelvliJW5OKbszcZgYiSACDJ-n66YhI49GXZ-Ftw57EURua5ZxK2sEt1Qvy8M3hX-vAHT60y9DTarPv2_F1oqjCYMC3iCfT5zaHZOfK9Z-d451IrBJ6-dKlBMuGHNB6PWAV0FqNVJyUUsqk56TiFJ9ZZNKLinyPyS8tv1o2=w1280" alt="Combo #30757" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#30757</span>
+          <span class="combo-cantidad">50 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUB1A_ZYHm6dcyK9GNsPq6PYJqpNtoy0r3dEVtcIcl48x7AWnciQ7U6XHv2_R2qevqdtCkYJ02E75h-TDp6bYU9Cl_Q2xf2lfR5aLpHx4WcdQayMscDDaHt_oI6nWMepc3O1pj0iyN2yyAzaYT8C066wVoTn6JYSrbRQAvx_9fXEHCfJmcUd4nNQSGBMSdjOJpZ05TynKFM0ONQwn9sjMrbG7Xe18Bgx0AHUA2Y=w1280" alt="Combo #30815" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#30815</span>
+          <span class="combo-cantidad">12 combos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HELADOS -->
+  <section class="seccion" id="helados">
+    <div class="seccion-header">
+      <div class="seccion-icono">
+        <svg viewBox="0 0 24 24"><path d="M12 2C9.24 2 7 4.24 7 7c0 2.07 1.19 3.87 2.93 4.78L12 22l2.07-10.22C15.81 10.87 17 9.07 17 7c0-2.76-2.24-5-5-5z"/></svg>
+      </div>
+      <h2 class="seccion-titulo">Helados</h2>
+      <span class="seccion-count">6 combos</span>
+    </div>
+    <div class="grilla">
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUCdzWSJwOzcZ0K12X2KaZbrI_QXcftmb5tj1Ca1WtxOz4DUiTVWV6F0-UpYoUEoabQBvpQARZRYgJWJq9aj_ugvM5_fQCEed5iOe7m92soVFo3HohvaW2NK1EFTDG2h4pYjkg_Ve44b5NzrZ9ec2-gi-HHv2XguIbX_zZvXzr_EnIGfuUOP4GP2tWty1YCclsfCM_PazLrHiGqERvLHMG2FK9rdKTuSFnaD=w1280" alt="Combo #20108" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#20108</span>
+          <span class="combo-cantidad">21 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUA6JoykRcue5Og6HU4Jw9863Wyb0zW5xbirrsDdYcoeLwFHLsV1pS3rLLEiF-kvZM5NP1KcWMQeNWeYOIvUYIz0jI7t2LsMadPur4m22cYCyuuKUikDjenLUcehwt-VTx8QEHxHw709hFtj-umxF7HlY7UgJ-gu7z9xQgLyVW5gNGJN6efhaFD4yCC-_hEU-oHwlFiJNZ7Um6IP-ZCubLmtf9aB_jBy923UZOg=w1280" alt="Combo #21331" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#21331</span>
+          <span class="combo-cantidad">26 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUCwoZ51FX1gZ-UKFqsHlYgERzf_dqhp4qbSymVDmzpaRsoGh2CWmaPdkPww0THmd0nvFhFI4Ra2EvBatAgTzjXS-zbzeE86Bb2wekdyN5ycKoax_-7lKSCPh-D_2XzY1dLRdin5E326On0UUlmCz2-nKdylRnVGuRkkb5R4gH0KP5wGarPy6EQh2QMALcX5hEG4VfujQoVAu3_dZ3aFoCpIg4XtK8TjR04i=w1280" alt="Combo #23072" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#23072</span>
+          <span class="combo-cantidad">19 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUDPQobO9qEaovvt6251WcAICVVg6cF2Oo3zEFCvB3mChBhQXdzXXEawHuYOtHm_y17REc0ysQCFTVS2Np5tH6-unHNnhgftqbyTLE3cr5LEsXZ3e6mLo6tA0zc9AVJacYAFUUVoZlgMIWG2vM5aK1-oT6X-xZJ2fUxBY5SsOitSj-x3CXmkUhyyzyNv6JPgRwOtL8zL8gucRFv_eLepdJBQceGrni4BYfRnwAA=w1280" alt="Combo #24081" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#24081</span>
+          <span class="combo-cantidad">25 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUAMwXOdwPaZFm_Kmv9i52AT9YlR5wy9FRsCCL5Ndle32vtWsWsu6MrZ8n_vbXOaeSYrbxIBwd2FFfpNPcodm0Kydwp53lVKKlFCz9vJsF7q7nk2S96jzC1GJtsvqBaOHnPXSsq0mYxkt-XwfT8mJF5wySp55s3rKSw46CMfC3ZW4DQIwKJ5HE4YQOvmCN2GYjQZ2afVL2QNTu0MXeuc6OWxIhw5FXy8BRMn=w1280" alt="Combo #24784" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#24784</span>
+          <span class="combo-cantidad">20 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUCb9FUje-uR5ohDcGNA5rrmlCCAh1-pjWXstJg5Seu_foAG85EQHQKXr3TAsV0DepJMYpOFvBy5dvC41ef5BpqAQsEwz4bnj6oOMXOUYzHT4MiEmlLRPy7yNJzu8rXiQ_oOe5rrRqX_kGShAVg7gpNAq4SN0wNu_P3y4FnvJtB_RrX59SjrQATQmvanOF-Wx-1Vh3bqCDTI1_7Q4n2DSomoPZyZsehC4p8CDss=w1280" alt="Combo #30181" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#30181</span>
+          <span class="combo-cantidad">17 combos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMBOLSA-T -->
+  <section class="seccion" id="embolsat">
+    <div class="seccion-header">
+      <div class="seccion-icono">
+        <svg viewBox="0 0 24 24"><path d="M19 6h-2c0-2.76-2.24-5-5-5S7 3.24 7 6H5c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-7-3c1.66 0 3 1.34 3 3H9c0-1.66 1.34-3 3-3z"/></svg>
+      </div>
+      <h2 class="seccion-titulo">Embolsa-T</h2>
+      <span class="seccion-count">6 combos</span>
+    </div>
+    <div class="grilla">
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUB2vD1sJY3Ggij0WTxitJNAcQwVEO2ORkpw0vpSvbZyzOvPmEiqoocbE0PnyFmsG-ocfNaCtHDg3NT45QGryVcggwiInkMDICukD1zkBYojOt8QY4l9tIdRhbxpriUo2aaYL_AUvzBGGnc7uwfiFLa5eYub6t3yNNrf33ORHFWSGB1FQZOgm5KmoEd0IfIjS6E69niZXcZlFlTIoSHbq28_cG0-XT2PbkAJ0BM=w1280" alt="Combo #AG2631" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#AG2631</span>
+          <span class="combo-cantidad">140 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUDtq5ARL21v9veMN9kqjRAHIskHKLD9tLNtlUC41KWBz0-wXvy91CQejk9I0_pCFhqD6kNd-gNG-mtbqYalbkw392kf4xoQ6ff8R_5ceGQVywGxmTcXhCoNYROvF9koe9DMubKpxr_asPyVFvK_6-81hmpqhGFYXtIVB6XmXB3v4AdwBHU7uMo1UbpX-VSTFbIHHm2EK9tbluvTthSJ0bfEwWK-8RPLrdow9CU=w1280" alt="Combo #AG3081" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#AG3081</span>
+          <span class="combo-cantidad">150 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUBmj5A62FfRgXLid_3YLOlnorwxftu12t53Xl965x-dX-gt-eDIsVGQjv2Uduo4iw762FcOLsLziBoTaSyRCpw_jXX2n4Wps4qrmQzc7QFi7vF3GsddTWFf8visbBUA_SpBG1zYkP9DizViAtiVuDWDlvFYZ3CkwEohjWYrhqchiXhxrK39Jweh_wwEwa8PYVBSFMZ5_YJPOjMvXZG8a0bYxBb_YnxH3Ub4=w1280" alt="Combo #AG3113" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#AG3113</span>
+          <span class="combo-cantidad">157 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUAoxiaBXeCd0QPk0w2GWJkxBx2_7YSpuSSr45hVvsC4nFEqEkrnVCG4atQxZ5hSK-xtqsDELmn4lYIVsegFMUrrihNX7yH-kpCDtTYNFMlPNvLIfrzVFTwKtw4RV-HncUQ9TgboXyzJbe-f7ijOWaffC_QGKTb3-1SOrC-ECqFXyiV71M3Tx5ktKbS19AlEo3G2pfLiR3w2FCPco7HqUtrIDA_M0iWifAa8g4fO0zDaWxoHtE4EPx8jSNu4=w1280" alt="Combo #AG14044" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#AG14044</span>
+          <span class="combo-cantidad">154 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUAz56EqW_bZoyxp7_OR2yNKt_wNo8yi5sWyc8-_skHXLMNx7TMeh3u9Zncs9q4Q6AR6q0smUFa8g4fO0zDaWxoHtE4EPx8jSNu4=w1280" alt="Combo #AG14750" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#AG14750</span>
+          <span class="combo-cantidad">114 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUA-eKxS4K8VItqEZLM69c_GYo2JceQgIbmgEfKWjTBkoqwRYSELmn4lYIVsegFMUrrihNX7yH-kpCDtTYNFMlPNvLIfrzVFTwKtw4RV-HncUQ9TgboXyzJbe-f7ijOWaffC_QGKTb3-1SOrC-ECqFXyiV71M3Tx5ktKbS19AlEo3G2pfLiR3w2FCPco7HqUtrIDA_M0iWifAa8g4fO0zDaWxoHtE4EPx8jSNu4=w1280" alt="Combo #AG23030" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#AG23030</span>
+          <span class="combo-cantidad">38 combos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AXF -->
+  <section class="seccion" id="axf">
+    <div class="seccion-header">
+      <div class="seccion-icono">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <h2 class="seccion-titulo">AXF</h2>
+      <span class="seccion-count">2 combos</span>
+    </div>
+    <div class="grilla">
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUDGjgnSgD3EZs9WeZSj5zz2cpf7wKdSThabUQIhb5Dy5IFT5atC4xXHA0W5bE0fadRWkx1gxQAIJlRyX9yJyTmdHDmxtgH1RZ4IKkIxPyMZsmN5L05g1BwADoJbM0MVwAs2y49PWoWkWuiJLpz6J8jQcB1Jeu_MdjmnpCWL5Ld1kMz4mWEo6M_UUL1_ilvGiqv0nwZnsFyYtdF_T1XTHjr88jBouotbYBR9Nmc=w1280" alt="Combo #AG2631" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#AG2631</span>
+          <span class="combo-cantidad">140 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUB2vfOmBy9XyznWerEHGRsAyC4Kh9USi7dJ4IoKr_19xt6ilyrvW_bFIT8mQHE6jKOGeITc_d0Tno6VG9Fub32gsCYzRFv8ZGk2bEW4q2tho2i20KTcDCszGj3jmreZNBWO4wYwlhadygR3_d5Zl7PpiqVy_VmoeGaq7PJ8XE6l5PeLg5fCisFbZoPBA4nrTKO1u20OFyGRbA_N1GixPtrIS5mymwzwT49pcek=w1280" alt="Combo #AG3081" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#AG3081</span>
+          <span class="combo-cantidad">150 combos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMADORES -->
+  <section class="seccion" id="programadores">
+    <div class="seccion-header">
+      <div class="seccion-icono">
+        <svg viewBox="0 0 24 24"><path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg>
+      </div>
+      <h2 class="seccion-titulo">Programadores</h2>
+      <span class="seccion-count">6 combos</span>
+    </div>
+    <div class="grilla">
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUB8LJ7vw6K6XUq-DhTnmuI7nNzhZzmaypUnCHAJ3nrnmAsvsyHf0oaXqNXlBDMhspBqnsdq2nF4m60BzTGWwp4FaX7ZW0WOWgIfUoa63DeOqHQfaoF3Jd7dR598ohT10AALyp_YsW_xNnmp5mbWhEcyFOpVeTqKYQ9_i8XumsS7iacM0zZwlrCYuPGwMiq5odMeYpDugrikY76v5EcTt231YwtWX3UWBOHs=w1280" alt="Combo #21180" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#21180</span>
+          <span class="combo-cantidad">12 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUCcQOuOQzl_zSHqcWhMjxlo7jZyo7Rt7HD2QXuqrdAmM40jGHX2A1-dqpz97AV9nsLlMXyWYb576XRt6MuLVTxtOj3EtmGZUHd5uOcoYufliUi-yrLhJcbbAtnomaPeKTSkodPWA7VLE4Vx4kpu7mxfoAb39YCBg7uacPFEv5AYRZ0rF93Vftq1l4BnAJKmRc8L_9s6SuwlyJkYoxzBjGpfre_XDTYjtTbnXdc=w1280" alt="Combo #21500" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#21500</span>
+          <span class="combo-cantidad">49 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUAFOvFbx_PHqxloG15Pe2ac1p4k4awdLVmVh6Y-AeNf4dEsaEahezx8zI00RNYA7OKrrQAga4-8hvYwf5Fgqhl_7pvVYjz2gWSKWAOBQNNJrkd0VzJLaxpPXymFj204myQ3ShVCvGnYNMgVVErHe3CwjhEZQdgTjDbQUebJF_KKSOQTjPCwuLUgyIiIw33OCGdvxpIyBRtlmGWZj--y8tK9INSPDLkcL8=w1280" alt="Combo #20139" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#20139</span>
+          <span class="combo-cantidad">500 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUDJPDa0JjxQCBUq1Qj9hz3w47FZypgKgtWwL5evtXHC_YVvYBZhN4Pe5j80jeCUIMJDesemyFZwnPxNN4-Z8LlSlaLt1O4mz6YW7p-Qo6R30Wg6MQLclIx_rTDkVzM_0cZMUen8DLZr2XilDm-zbBsude_PQ_X8iiibUaXu7lXkTaoNxcTpTR6j4KWK1K8YulDJk2adFhKa1OjpfDl2uTVOfcKBC3pmMqPb=w1280" alt="Combo #23200" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#23200</span>
+          <span class="combo-cantidad">29 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUB-WICpdVsQ6I5evAAK-tuOm3LlICxZ7HgXAA18hhFG96IlxJEVG4S-3GBU9JUrY1yFwGecUJzG5L0rXtCZ6ddx_T69iU7ipx8iqohxZv8gnf0kV61vcmHyQc3LW91JZ992ORPSkZ_BvzLB38mnTlKIbZiax8lktrAp_l8coimP7o_BK-GKxc6aQcDICheOalIr_IlnMv9omtto0Ay3cv0ZQzg5UdU0xHfW_-c=w1280" alt="Combo #29173" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#29173</span>
+          <span class="combo-cantidad">50 combos</span>
+        </div>
+      </div>
+      <div class="combo-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUCZuiNvbSa2LQkIFBctEoreMkOrSB9J_UZoPVybBxMn1eqpWADPQzPiWFH5iywsked8c5wLrgzfvti9mHSJAvRkxaKAt7kmdOP3gS0Du4B38pAdUW1Bmro1kGdkcc-_HoXmiydYHV3Dr19m2ZWeil3OCn0XuM4_o2D-YDQ09Y6mOVpwar0A5LwU8hFWU_fmZHaYCeNE0rkYzSCoum6QF2HvtqzLuIFLGLZQ=w1280" alt="Combo #30255" onerror="this.parentNode.innerHTML='<div class=\'img-placeholder\'>Sin imagen</div>'">
+        <div class="combo-info">
+          <span class="combo-codigo">#30255</span>
+          <span class="combo-cantidad">14 combos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Catálogo de Combos 2026 · Distribuidora Arcor · Solo para uso interno del equipo de ventas
+</footer>
+
+<button id="btn-top" title="Volver arriba">&#8679;</button>
+
+<script>
+  const btn = document.getElementById('btn-top');
+
+  window.addEventListener('scroll', function() {
+    btn.classList.toggle('visible', window.scrollY > 300);
+  });
+
+  btn.addEventListener('click', function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Nav activo al scrollear
+  const secciones = document.querySelectorAll('.seccion');
+  const navLinks = document.querySelectorAll('nav a');
+
+  window.addEventListener('scroll', function() {
+    let actual = '';
+    secciones.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 120) actual = s.id;
+    });
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + actual);
+    });
+  });
+</script>
+
+</body>
+</html>
